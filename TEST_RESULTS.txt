@@ -1,0 +1,52 @@
+v0.6 NON-GUI SOFTWARE TESTS
+Python syntax: 20 modules parsed.
+
+test_abnormal (test_chemistry.ChemistryTests.test_abnormal) ... ok
+test_bad_solvent (test_chemistry.ChemistryTests.test_bad_solvent) ... ok
+test_command_gas (test_chemistry.ChemistryTests.test_command_gas) ... ok
+test_command_solvent (test_chemistry.ChemistryTests.test_command_solvent) ... ok
+test_failure (test_chemistry.ChemistryTests.test_failure) ... ok
+test_gap (test_chemistry.ChemistryTests.test_gap) ... ok
+test_invalid_order (test_chemistry.ChemistryTests.test_invalid_order) ... ok
+test_last_orbital_table (test_chemistry.ChemistryTests.test_last_orbital_table) ... ok
+test_missing_normal_termination (test_chemistry.ChemistryTests.test_missing_normal_termination) ... ok
+test_no_tags (test_chemistry.ChemistryTests.test_no_tags) ... ok
+test_opt_converged (test_chemistry.ChemistryTests.test_opt_converged) ... ok
+test_opt_not_converged (test_chemistry.ChemistryTests.test_opt_not_converged) ... ok
+test_parser (test_chemistry.ChemistryTests.test_parser) ... ok
+test_process_cancel (test_chemistry.ChemistryTests.test_process_cancel) ... ok
+test_process_failure (test_chemistry.ChemistryTests.test_process_failure) ... ok
+test_process_fixture (test_chemistry.ChemistryTests.test_process_fixture) ... ok
+test_process_timeout (test_chemistry.ChemistryTests.test_process_timeout) ... ok
+test_border (test_core.Tests.test_border) ... ok
+test_conversion (test_core.Tests.test_conversion) ... ok
+test_invalid (test_core.Tests.test_invalid) ... ok
+test_pce (test_core.Tests.test_pce) ... ok
+test_screen (test_core.Tests.test_screen) ... ok
+test_store (test_core.Tests.test_store) ... ok
+test_unfavorable (test_core.Tests.test_unfavorable) ... ok
+test_bond_replacement (test_drawing.DrawingTests.test_bond_replacement) ... ok
+test_delete_reindexes_bonds (test_drawing.DrawingTests.test_delete_reindexes_bonds) ... ok
+test_overlap_refused_without_mutation (test_drawing.DrawingTests.test_overlap_refused_without_mutation) ... ok
+test_ring_sizes_and_undo (test_drawing.DrawingTests.test_ring_sizes_and_undo) ... ok
+test_absorbance_constant (test_research.ResearchTests.test_absorbance_constant) ... ok
+test_absorbance_zero (test_research.ResearchTests.test_absorbance_zero) ... ok
+test_bad_spectra (test_research.ResearchTests.test_bad_spectra) ... ok
+test_csv_headers (test_research.ResearchTests.test_csv_headers) ... ok
+test_example (test_research.ResearchTests.test_example) ... ok
+test_fret_distance_dependence (test_research.ResearchTests.test_fret_distance_dependence) ... ok
+test_fret_equal_radius (test_research.ResearchTests.test_fret_equal_radius) ... ok
+test_fret_extremes (test_research.ResearchTests.test_fret_extremes) ... ok
+test_fret_invalid (test_research.ResearchTests.test_fret_invalid) ... ok
+test_missing_editor (test_research.ResearchTests.test_missing_editor) ... ok
+test_sorted_wavelengths (test_research.ResearchTests.test_sorted_wavelengths) ... ok
+test_zip_safe (test_research.ResearchTests.test_zip_safe) ... ok
+test_zip_traversal (test_research.ResearchTests.test_zip_traversal) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.486s
+
+OK
+
+
+Not runtime-tested: PySide6 GUI, JSME download/JS API, RDKit descriptors or geometry, real xTB, Windows launchers.

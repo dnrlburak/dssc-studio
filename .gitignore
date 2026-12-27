@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated editor host & downloaded JSME vendor bundle
+editor_host.html
+vendor/
+
+# Local databases & temp files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
